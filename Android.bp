@@ -1,0 +1,25 @@
+package {
+    default_applicable_licenses: ["external_rust_accesskit_license"],
+}
+
+license {
+    name: "external_rust_accesskit_license",
+    visibility: [":__subpackages__"],
+    license_kinds: [
+        "SPDX-license-identifier-Apache-2.0",
+        "SPDX-license-identifier-BSD-3-Clause",
+    ],
+    license_text: [
+        "LICENSE-APACHE",
+        "LICENSE.chromium",
+    ],
+}
+
+filegroup {
+    name: "external_rust_accesskit_license_text",
+    srcs: [
+        "LICENSE-APACHE",
+        "LICENSE.chromium",
+    ],
+    visibility: [":__subpackages__"],
+}

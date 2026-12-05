@@ -1,0 +1,13 @@
+--- a/Android.bp
++++ b/Android.bp
+@@ -9,6 +9,9 @@ package {
+ license {
+     name: "external_rust_crates_accesskit_consumer_license",
+     visibility: [":__subpackages__"],
+-    license_kinds: ["SPDX-license-identifier-Apache-2.0"],
++    license_kinds: [
++        "SPDX-license-identifier-Apache-2.0",
++        "SPDX-license-identifier-BSD-3-Clause",
++    ],
+     license_text: [":external_rust_accesskit_license_text"],
+ }

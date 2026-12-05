@@ -1,0 +1,29 @@
+{
+  "features": [],
+  "min_sdk_version": "29",
+  "run_cargo": false,
+  "package": {
+    "accesskit": {
+      "license_text": [
+        ":external_rust_accesskit_license_text"
+      ],
+      "patch": "patches/Android.bp.patch"
+    },
+    "accesskit_consumer": {
+      "license_text": [
+        ":external_rust_accesskit_license_text"
+      ],
+      "patch": "patches/accesskit_consumer.Android.bp.patch"
+    }
+  },
+  "workspace_excludes": [
+    "accesskit_android",
+    "accesskit_atspi_common",
+    "accesskit_ios",
+    "accesskit_macos",
+    "accesskit_unix",
+    "accesskit_windows",
+    "accesskit_winit",
+    "example_common"
+  ]
+}
